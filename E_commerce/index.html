@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== HEADER START ===== -->
+<header class="header">
+    <div class="top-header">
+ 
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html">Smart Shop</a>
+            <img src="images/logo.jpeg" alt="Smart Shop logo">   
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search products....">
+            <button id="searchBtn">🔍</button>
+        </div>
+        <!-- Header Icons -->
+        <div class="header-icons">
+            <a href="#" title="Wishlist">❤️</a>
+            <a href="cart.html" title="Cart">🛒 <span id="cartCount">0</span></a>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">
+            ☰
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1>
+                SHOP SMARTER <br>
+                LIVE BETTER.
+            </h1>
+            <p>
+                Discover premium products at great Prices, with fast 
+                delivery and secure payment.
+            </p>
+            <div class="cta-buttons">
+                <a href="products.html" class="btn-primary"> 🛒 Shop Now</a>
+                <a href="products.html" class="btn-secondary">Explore Products</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/open shop.jpeg" alt="Live products">
+        </div>
+    </div>
+</section>
+
+<!-- ===== FEATURED PRODUCTS SECTION ===== -->
+<section class="featured-products">
+    <div class="product-container">
+        
+        <!-- ONE heading for the whole section -->
+        <h2 class="section-title">⭐ Featured Products</h2>
+
+        <!-- Products Grid - ALL products inside ONE grid -->
+        <div class="products-grid">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/headphones.jpeg" alt="Wireless headphones">
+                    <button class="wishlist-btn">♡</button>
+                    <span class="sale-badge"> 20% OFF</span>
+                </div>
+                <h3 class="product-name">Headphones</h3>
+                <div class="product-rating">
+                    <span class="rating-number">⭐ 5.0 (142)</span>
+                    <span class="rating-count">(203 reviews)</span>
+                </div>
+                <div class="product-price">
+                    <span class="old-price">PKR 14,950</span>
+                    <span class="new-price">PKR 12,000</span>
+                </div>
+                <button class="add-to-cart">🛒 Add to Cart</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/cloths.jpeg" alt="Women's cloths">
+                    <button class="wishlist-btn">♡</button>
+                    <span class="sale-badge"> 20% OFF</span>
+                </div>
+                <h3 class="product-name">women's Clothing</h3>
+                <div class="product-rating">
+                    <span class="rating-number">⭐ 4.6 (344)</span>
+                    <span class="rating-count">(288 reviews)</span>
+                </div>
+                <div class="product-price">
+                    <span class="old-price">PKR 9800</span>
+                    <span class="new-price">PKR 6000</span>
+                </div>
+                <button class="add-to-cart">🛒 Add to Cart</button>
+            </div>
+    
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/shoes.jpeg" alt="Shoes">
+                    <button class="wishlist-btn">♡</button>
+                    <span class="sale-badge"> 20% OFF</span>
+                </div>
+                <h3 class="product-name">Shoes</h3>
+                <div class="product-rating">
+                    <span class="rating-number">⭐ 4.4 (134)</span>
+                    <span class="rating-count">(590 reviews)</span>
+                </div>
+                <div class="product-price">
+                   <span class="old-price">PKR 1400</span>
+                    <span class="new-price">PKR 1200</span>
+                </div>
+                <button class="add-to-cart">🛒 Add to Cart</button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/perfumes.jpeg" alt="Perfumes">
+                    <button class="wishlist-btn">♡</button>
+                    <span class="sale-badge"> 20% OFF</span>
+                </div>
+                <h3 class="product-name">Perfumes</h3>
+                <div class="product-rating">
+                    <span class="rating-number">⭐ 4.9 (3,444)</span>
+                    <span class="rating-count">(5,450 reviews)</span>
+                </div>
+                <div class="product-price">
+                    <span class="old-price">PKR 1800</span>
+                    <span class="new-price">PKR 1450</span>
+                </div>
+                <button class="add-to-cart">🛒 Add to Cart</button>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/watchs.jpeg" alt="Watches">
+                    <button class="wishlist-btn">♡</button>
+                    <span class="sale-badge"> 20% OFF</span>
+                </div>
+                <h3 class="product-name">Watches</h3>
+                <div class="product-rating">
+                    <span class="rating-number">⭐ 4.4 (124)</span>
+                    <span class="rating-count">(543 reviews)</span>
+                </div>
+                <div class="product-price">
+                   <span class="old-price">PKR 1990</span>
+                    <span class="new-price">PKR 1500</span>
+                </div>
+                <button class="add-to-cart">🛒 Add to Cart</button>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/laptops.jpeg" alt="Laptops">
+                    <button class="wishlist-btn">♡</button>
+                    <span class="sale-badge"> 20% OFF</span>
+                </div>
+                <h3 class="product-name">Laptops</h3>
+                <div class="product-rating">
+                    <span class="rating-number">⭐ 5.0 (343)</span>
+                    <span class="rating-count">(545 reviews)</span>
+                </div>
+                <div class="product-price">
+                   <span class="old-price">PKR 38,950</span>
+                    <span class="new-price">PKR 34,000</span>
+                </div>
+                <button class="add-to-cart">🛒 Add to Cart</button>
+            </div>
+
+        </div> <!-- end products-grid -->
+
+    </div> <!-- end container -->
+</section>
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Shop Info -->
+        <div class="footer-column">
+            <h3>Smart Shop</h3>
+            <p>
+                Quality products at affordable prices.
+                Shop with confidence and enjoy fast delivery.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="categories.html">Categories</a>
+            <a href="offers.html">Offers</a>
+            <a href="cart.html">Cart</a>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-column">
+            <h3>Customer Service</h3>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">About Us</a>
+            <a href="shipping.html">Shipping Information</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+
+        <!-- Contact -->
+         <div class="footer-column">
+            <h3> Contact Info </h3>
+            <a href="tel:+923001234567">📞 +92 349 5253485</a>
+            <p><a href="mailto:info@cccawaisccc.com">📧info@cccawaisccc.com</a></p>
+            <p>📍 Lahore, Pakistan</p>
+        </div>
+      <div class="footer-column social-links">
+      <h3>Follow Us</h3>
+      <a href="#" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="#" aria-label="YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+      <a href="#" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+       </a>
+      </div>
+       <!-- Footer Bottom -->
+      <div class="footer-bottom">
+      <p>© 2026 Smart Shop. All Rights Reserved.</p>
+     </div>
+ </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"  content="width=device-width, initial-scale=1.0">
+
+    <title>Products - Smart Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+
+<header class="header">
+
+    <div class="top-header">
+
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html">Smart Shop</a>
+            <img src="images/logo.jpeg" alt="Smart Shop logo">
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button id="searchBtn" >🔍</button>
+        </div>
+
+        <!-- Header Icons -->
+        <div class="header-icons">
+
+            <a href="offers.html" title="Wishlist">
+                ❤️
+            </a>
+
+            <a href="cart.html" title="Cart">
+                🛒 <span id="cartCount" >0</span>
+            </a>
+
+            <a href="login.html" class="login-btn">
+                Login
+            </a>
+
+        </div>
+
+        <!-- Hamburger -->
+        <div class="hamburger" onclick="toggleMenu()">
+            ☰
+        </div>
+
+    </div>
+
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <ul class="nav-menu">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="products.html">Products</a>
+            </li>
+
+            <li>
+                <a href="categories.html">Categories</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+<section class="products-section">
+
+    <div class="products-container">
+
+        <div class="products-heading">
+            <span>OUR PRODUCTS</span>
+            <h1>Explore Our Products</h1>
+            <p>Choose from our collection of quality products at affordable prices.</p>
+        </div>
+
+        <div class="products-grid">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    <img src="images/headphones.jpeg" alt="Headphones">
+                </div>
+
+                <div class="product-info">
+                    <h2>Headphones</h2>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ <span>5.0</span></div>
+                    <p class="product-price">PKR 12,000</p>
+                    <button class="add-cart-btn">🛒 Add to Cart</button>
+                </div>
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    <img src="images/cloths.jpeg" alt="Women's Clothes">
+                </div>
+
+                <div class="product-info">
+                    <h2>Women's Clothes</h2>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ <span>4.8</span></div>
+                    <p class="product-price">PKR 6,000</p>
+                    <button class="add-cart-btn">🛒 Add to Cart</button>
+                </div>
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    <img src="images/shoes.jpeg" alt="Shoes">
+                </div>
+
+                <div class="product-info">
+                    <h2>Shoes</h2>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ <span>4.6</span></div>
+                    <p class="product-price">PKR 1200</p>
+                    <button class="add-cart-btn">🛒 Add to Cart</button>
+                </div>
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    <img src="images/perfumes.jpeg" alt="Perfumes">
+                </div>
+
+                <div class="product-info">
+                    <h2>Perfumes</h2>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ <span>4.9</span></div>
+                    <p class="product-price">PKR 1450</p>
+                    <button class="add-cart-btn">🛒 Add to Cart</button>
+                </div>
+            </div>
+
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    <img src="images/watchs.jpeg" alt="Watches">
+                </div>
+
+                <div class="product-info">
+                    <h2>Watches</h2>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ <span>4.7</span></div>
+                    <p class="product-price">PKR 1500</p>
+                    <button class="add-cart-btn">🛒 Add to Cart</button>
+                </div>
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    <img src="images/laptops.jpeg" alt="Laptops">
+                </div>
+
+                <div class="product-info">
+                    <h2>Laptops</h2>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ <span>5.0</span></div>
+                    <p class="product-price">PKR 34,000</p>
+                    <button class="add-cart-btn">🛒 Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===== FOOTER ===== -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+
+        <div class="footer-column">
+
+            <h3>
+                Smart Shop
+            </h3>
+
+            <p>
+                Quality products at affordable prices.
+                Shop with confidence and enjoy fast delivery.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="categories.html">Categories</a>
+            <a href="offers.html">Offers</a>
+            <a href="cart.html">Cart</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Customer Service
+            </h3>
+
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">About Us</a>
+            <a href="shipping.html">Shipping Information</a>
+            <a href="privacy.html">Privacy Policy</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Contact Info
+            </h3>
+
+            <a href="tel:+923001234567">
+                📞 +92 300 1234567
+            </a>
+
+            <a href="mailto:info@cccawaisccc.com">
+                📧 info@cccawaisccc.com
+            </a>
+
+            <p>
+                📍 Lahore, Pakistan
+            </p>
+
+        </div>
+
+
+        <div class="footer-column social-links">
+
+            <h3>
+                Follow Us
+            </h3>
+
+            <a href="#" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+            <a href="#" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Smart Shop. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
